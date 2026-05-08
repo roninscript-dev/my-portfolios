@@ -40,7 +40,7 @@ export default function Navbar() {
     <header className="w-full py-4 px-6 border-b border-border bg-background sticky top-0 z-50">
       <div className="max-w-6xl mx-auto flex justify-between items-center relative">
         <Link
-          href="/#home"
+          href="#home"
           className="flex items-center gap-1.5 relative group cursor-pointer"
         >
           <div className="text-primary font-mono font-bold text-lg transition-transform duration-300 group-hover:scale-110">

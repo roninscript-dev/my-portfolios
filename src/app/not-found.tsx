@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 export default function NotFound() {
   useEffect(() => {
-    window.location.replace("/");
+    window.location.replace("/my-portfolios/");
   }, []);
 
   return null;

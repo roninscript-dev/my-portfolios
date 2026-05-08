@@ -79,7 +79,7 @@ export default function About() {
 
                 <div className="w-full h-full bg-surface/30 rounded-xl overflow-hidden relative border border-border/50 z-10">
                   <img
-                    src="/assets/profile.webp"
+                    src="/my-portfolios/assets/profile.webp"
                     alt="Profile"
                     className="w-full h-full object-cover rounded-xl"
                     loading="lazy"

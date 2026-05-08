@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 const certImages = Array.from(
   { length: 9 },
-  (_, i) => `/assets/certifications/cert-${i + 1}.webp`,
+  (_, i) => `/my-portfolios/assets/certifications/cert-${i + 1}.webp`,
 );
 const duplicatedCerts = [...certImages, ...certImages];
 
