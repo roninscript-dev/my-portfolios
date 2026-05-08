@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+    --color-background: #0f1115; /* สีพื้นหลังหลัก เข้มสุด */
+    --color-surface: #1a1d24; /* สีพื้นหลังรอง (พวกการ์ดต่างๆ) */
+    --color-primary: #5a7bfc; /* สีฟ้าน้ำเงินสว่างสำหรับปุ่มหรือตัวเน้น */
+    --color-text-main: #ffffff; /* สีตัวอักษรหลัก (ขาว) */
+    --color-text-muted: #9ca3af; /* สีตัวอักษรรอง (เทา) */
+    --color-border: #2a2e39; /* สีเส้นขอบบางๆ */
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text-muted);
+}
